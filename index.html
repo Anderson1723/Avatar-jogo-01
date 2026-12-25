@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Avatar — O Caminho dos Quatro Elementos</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="loading"><div class="rune">四</div><h1>O CAMINHO DOS QUATRO ELEMENTOS</h1><p>Preparando o mundo...</p></div>
+  <div class="hud">
+    <header class="topbar">
+      <div class="brand"><span>✦</span><div><b>AVATAR</b><small>O CAMINHO DOS QUATRO ELEMENTOS</small></div></div>
+      <div class="quest"><small>MISSÃO ATUAL</small><b id="quest-title">O chamado da aldeia</b><span id="quest-desc">Encontre Katara perto do rio.</span></div>
+      <div class="energy"><small>ENERGIA</small><div class="energy-bar"><i id="energy-fill"></i></div><span id="energy-text">100%</span></div>
+    </header>
+
+    <section class="element-panel">
+      <small class="panel-heading">DOMÍNIO ELEMENTAL</small>
+      <div class="elements">
+        <button class="element active" data-element="air"><span>〰</span><b>AR</b><kbd>1</kbd></button>
+        <button class="element" data-element="water"><span>❄</span><b>ÁGUA</b><kbd>2</kbd></button>
+        <button class="element" data-element="earth"><span>◆</span><b>TERRA</b><kbd>3</kbd></button>
+        <button class="element" data-element="fire"><span>♨</span><b>FOGO</b><kbd>4</kbd></button>
+      </div>
+      <button id="avatar-mode" class="avatar-button">✧ MODO AVATAR <kbd>Q</kbd></button>
+      <p class="hint">Clique no mundo ou pressione <b>ESPAÇO</b> para usar o poder.</p>
+    </section>
+
+    <section class="mission-panel">
+      <small class="panel-heading">SUA JORNADA</small>
+      <div class="objective"><i></i><div><b id="objective-main">Fale com Katara</b><span id="objective-sub">Aproxime-se e pressione E</span></div></div>
+      <div class="progress"><i id="progress-fill"></i></div>
+      <small id="progress-label">0 / 3 etapas</small>
+    </section>
+
+    <div id="interaction" class="interaction hidden"><kbd>E</kbd><span id="interaction-text">Conversar</span></div>
+    <div id="dialogue" class="dialogue hidden">
+      <small id="speaker">KATARA</small><p id="dialogue-text"></p>
+      <button id="dialogue-next">CONTINUAR　›</button>
+    </div>
+    <div id="toast" class="toast"></div>
+    <footer class="controls">
+      <span>WASD <small>MOVER</small></span><span>MOUSE <small>CÂMERA</small></span>
+      <span>SHIFT <small>CORRER</small></span><span>E <small>INTERAGIR</small></span>
+      <span>CLIQUE / ESPAÇO <small>DOMÍNIO</small></span>
+    </footer>
+  </div>
+  <script type="module" src="game.js"></script>
+</body>
+</html>
